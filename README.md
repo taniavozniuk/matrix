@@ -39,3 +39,4 @@ Add and remove rows with recalculation
 
 ## Demo
 
+[Demo](https://taniavozniuk.github.io/matrix/)
